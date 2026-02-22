@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { getAllBooks } from "../services/catalogService";
 import { useNavigate } from "react-router-dom";
 
+// BooksPage component to display list of books with options to view copies, add copy, and edit book details
 export default function BooksPage() {
   const [books, setBooks] = useState([]);
   const navigate = useNavigate();
